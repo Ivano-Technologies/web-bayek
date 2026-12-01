@@ -59,5 +59,5 @@ Server-only, by `topic`:
 ## Notes
 
 - Integrated Services uses teal only. Green appears only in the wordmark E.
-- The street address is on the Contact page only.
+- The Contact office line is Abuja, Nigeria.
 - No phone numbers, `tel:` links or phone fields.
