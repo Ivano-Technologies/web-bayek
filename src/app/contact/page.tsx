@@ -39,7 +39,7 @@ export default function ContactPage() {
             </div>
             <div>
               <p className="eyebrow">Office</p>
-              <p>Saham Plaza, Wuse II, Abuja</p>
+              <p>Abuja, Nigeria</p>
             </div>
           </div>
         </div>
