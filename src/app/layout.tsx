@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Montserrat } from "next/font/google";
 import { Analytics } from "@/components/analytics";
+import { bayekJsonLd, serializeJsonLd } from "@/lib/seo";
 import "./globals.css";
 
 const montserrat = Montserrat({
@@ -50,6 +51,10 @@ export default function RootLayout({
   return (
     <html lang="en-NG" className={montserrat.variable}>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: serializeJsonLd(bayekJsonLd()) }}
+        />
         {children}
         <Analytics />
       </body>
