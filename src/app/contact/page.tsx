@@ -55,6 +55,10 @@ export default function ContactPage() {
                 <dd>
                   <a href="mailto:services@bayek.org">services@bayek.org</a>
                 </dd>
+                <dt>Phone</dt>
+                <dd>
+                  <a href="tel:+2348067844858">+234 806 784 4858</a>
+                </dd>
               </dl>
             </div>
             <div className="card con">

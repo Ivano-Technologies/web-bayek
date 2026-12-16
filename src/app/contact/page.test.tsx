@@ -61,4 +61,19 @@ describe("Contact office address", () => {
     }
     expect(hits).toEqual([]);
   });
+
+  test("Integrated Services phone is current and old number is absent", () => {
+    const contact = readFileSync(
+      join(root, "src/app/contact/page.tsx"),
+      "utf8",
+    );
+    const footer = readFileSync(
+      join(root, "src/components/site-footer.tsx"),
+      "utf8",
+    );
+    expect(contact).toContain('href="tel:+2348067844858"');
+    expect(footer).toContain('href="tel:+2348067844858"');
+    expect(contact + footer).not.toContain("8099282524");
+    expect(contact + footer).not.toContain("809 928 2524");
+  });
 });

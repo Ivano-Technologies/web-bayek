@@ -18,6 +18,9 @@ export function SiteFooter() {
                 <a href="mailto:services@bayek.org">services@bayek.org</a>
               </li>
               <li>
+                <a href="tel:+2348067844858">+234 806 784 4858</a>
+              </li>
+              <li>
                 <Link href="/integrated-services">Integrated Services</Link>
               </li>
             </ul>
